@@ -1,0 +1,13 @@
+{{ define "main" }}
+  <article class="post">
+    <h1 class="post-title">{{ .Title }}</h1>
+    {{ if eq .Section "posts" }}{{ partial "post-meta.html" . }}{{ end }}
+    <div class="content">{{ .Content }}</div>
+    {{ if eq .Section "posts" }}
+      <nav class="pager" aria-label="More posts">
+        {{ with .NextInSection }}<a href="{{ .RelPermalink }}">← {{ .Title }}</a>{{ end }}
+        {{ with .PrevInSection }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}
+      </nav>
+    {{ end }}
+  </article>
+{{ end }}

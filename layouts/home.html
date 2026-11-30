@@ -1,0 +1,11 @@
+{{ define "main" }}
+  {{ $paginator := .Paginate (where site.RegularPages "Section" "posts") }}
+  {{ range $paginator.Pages }}
+    <article class="post">
+      <h2 class="post-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <div class="content">{{ .Content }}</div>
+      {{ partial "post-meta.html" . }}
+    </article>
+  {{ end }}
+  {{ partial "pager.html" $paginator }}
+{{ end }}

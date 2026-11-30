@@ -1,0 +1,41 @@
+baseURL = "https://timloughrist.com/"
+title = "Tim Loughrist"
+locale = "en-US"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+# Keep the old WordPress URLs so existing links keep working
+[permalinks.page]
+  posts = "/:year/:month/:day/:slug/"
+[permalinks.term]
+  categories = "/category/:slug/"
+  tags = "/tag/:slug/"
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[markup.highlight]
+  style = "github-dark"
+  noClasses = true
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[params]
+  description = "Tim Loughrist: software engineer with a background in analytic philosophy."
+
+[[menus.main]]
+  name = "Home"
+  pageRef = "/"
+  weight = 1
+[[menus.main]]
+  name = "About"
+  url = "/home/about-tim/"
+  weight = 2
+[[menus.main]]
+  name = "Portfolio"
+  url = "/home/portfolio/"
+  weight = 3
