@@ -5,10 +5,9 @@ weight: 1
 type: "page"
 ---
 
-{{< figure src="about_me_pic.png" alt="Me and my spouse." caption="Me and my favorite person, my spouse Katie." >}}
+{{< figure src="about_me_pic.png" alt="Me and my spouse." caption="Me and my favorite person, my spouse Katie." class="portrait" >}}
 
-[tim.loughrist@gmail.com](mailto:tim.loughrist@gmail.com)
-
+- [tim.loughrist@gmail.com](mailto:tim.loughrist@gmail.com)
 - [LinkedIn](https://linkedin.com/in/tim-loughrist-523712240)
 - [GitHub](https://github.com/tloughrist)
 
@@ -22,70 +21,26 @@ Outside of coding and philosophy, I am an avid tabletop gamer, bicycle aficionad
 
 ### Technical skills
 
-#### Languages
-
-**Ruby**
-
-**Ruby**
-
-**JavaScript**
-
-**TypeScript**
-
-**SQL**
-
-**TypeScript**
-
-#### Frameworks
-
-**Ruby on Rails**
-
-**React**
-
-#### Cloud & Tools
-
-**AWS**
-
-**Git**
-
-**GitHub Actions**
-
-**REST APIs**
-
-#### Practices
-
-**Agile Workflow**
-
-**AI-assisted Development**
-
-**Application Security**
-
-**Test-driven Development**
+{{< skills "Languages" "Ruby, JavaScript, TypeScript, SQL" >}}
+{{< skills "Frameworks" "Ruby on Rails, React" >}}
+{{< skills "Cloud & Tools" "AWS, Git, GitHub Actions, REST APIs" >}}
+{{< skills "Practices" "Agile Workflow, AI-assisted Development, Application Security, Test-driven Development" >}}
 
 ### General skills
 
-System Design
-
-Application Architecture
-
-Technical Communications
-
-Security-minded Development
-
-Mentorship
-
-Analytical Reasoning
+{{< skills "" "System Design, Application Architecture, Technical Communications, Security-minded Development, Mentorship, Analytical Reasoning" >}}
 
 ### Work experience
 
 **Software Engineer** – Social Assurance  
 (2023 – present)
 
-Full-stack software engineer working on a SaaS platform used by organizations to create, manage, archive, and analyze social media content. Build features using Ruby on Rails, React, and TypeScript while contributing to application modernization, security, integrations, production support, and AI-assisted development workflows.
+Full-stack software engineer developing and maintaining a SaaS platform for social media management, compliance, and analytics. Design and implement features using Ruby on Rails, React, and TypeScript, collaborating with stakeholders to translate business requirements into maintainable, extensible software. Contribute to application architecture, security, third-party integrations, and production reliability. Integrate AI-assisted development tools into engineering workflows to improve productivity, code quality, and technical problem-solving.
 
 **Philosophy Professor** – University of North Alabama  
-(2016 – 2023)  
-Served as a graduate teaching assistant, adjunct instructor, and assistant program coordinator while completing graduate studies in philosophy.
+(2016 – 2023)
+
+Tenured philosophy professor specializing in analytic epistemology. Taught undergraduate courses in philosophy, conducted original research, developed curricula, and contributed to academic program development and university service. Research focused on the nature of rational belief, epistemic justification, and defeat.
 
 ### Education
 

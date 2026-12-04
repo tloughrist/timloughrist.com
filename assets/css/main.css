@@ -75,3 +75,17 @@ iframe { max-width: 100%; }
   body { font-size: 1.15rem; }
   .site-title { margin-left: 0; order: -1; width: 100%; }
 }
+
+/* About page: circular portrait */
+.portrait { text-align: center; }
+.portrait img { width: min(260px, 70vw); aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 3px solid var(--surface); display: block; margin-inline: auto; }
+
+/* Skill chips: one labelled row per category */
+.skill-group { display: grid; grid-template-columns: 9rem 1fr; gap: 0.25rem 1rem; align-items: baseline; margin: 0 0 1.75rem; }
+.skill-label { margin: 0; color: var(--muted); font-size: 1rem; }
+.skill-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.skill-chips:only-child { grid-column: 1 / -1; }
+.skill-chips li { background: var(--surface); border-radius: 999px; padding: 0.15rem 0.8rem; font-size: 1rem; line-height: 1.6; }
+@media (max-width: 600px) {
+  .skill-group { grid-template-columns: 1fr; }
+}

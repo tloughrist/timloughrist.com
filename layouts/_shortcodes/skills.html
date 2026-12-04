@@ -1,0 +1,9 @@
+{{- /* Usage: {{< skills "Label" "Skill one, Skill two, ..." >}} — renders one labelled row of skill chips. */ -}}
+{{- $label := .Get 0 -}}
+{{- $items := split (.Get 1) "," -}}
+<div class="skill-group">
+  {{- with $label }}<p class="skill-label">{{ . }}</p>{{ end }}
+  <ul class="skill-chips"{{ with $label }} aria-label="{{ . }}"{{ end }}>
+    {{- range $items }}{{ with trim . " " }}<li>{{ . }}</li>{{ end }}{{ end -}}
+  </ul>
+</div>
