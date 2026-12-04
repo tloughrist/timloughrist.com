@@ -1,0 +1,22 @@
+{{- /* An active project card.
+  {{< project title="…" years="…" stack="…" status="…" image="file.png" alt="…" repo="https://…" demo="https://…" demo_note="…" >}}
+  Markdown description
+  {{< /project >}}
+  image is a resource in the page bundle; it is resized/cropped to 16:9 here. */ -}}
+{{- $img := "" -}}
+{{- with .Get "image" }}{{ with $.Page.Resources.Get . }}{{ $img = .Fill "960x540 jpg q80 Center" }}{{ end }}{{ end -}}
+<article class="project">
+  {{- with $img }}
+  <img class="project-image" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="{{ $.Get "alt" }}" loading="lazy">
+  {{- end }}
+  <div class="project-body">
+    <h3 class="project-title">{{ .Get "title" }}{{ with .Get "status" }} <span class="badge">{{ . }}</span>{{ end }}</h3>
+    <p class="project-meta">{{ .Get "years" }}{{ with .Get "stack" }} · {{ . }}{{ end }}</p>
+    {{ .Inner | .Page.RenderString (dict "display" "block") }}
+    <p class="project-links">
+      {{- with .Get "repo" }}<a href="{{ . }}">Source on GitHub</a>{{ end -}}
+      {{- with .Get "demo" }} · <a href="{{ . }}">Live demo</a>{{ end -}}
+      {{- with .Get "demo_note" }} · <span class="project-note">{{ . }}</span>{{ end -}}
+    </p>
+  </div>
+</article>
