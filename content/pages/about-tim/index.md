@@ -5,7 +5,7 @@ weight: 1
 type: "page"
 ---
 
-{{< figure src="about_me_pic.png" alt="Me and my spouse." caption="Me and my favorite person, my spouse Katie." class="portrait" >}}
+{{< figure src="tim-portrait.jpg" alt="Tim Loughrist, in glasses and a dark cap" class="portrait" >}}
 
 - [tim.loughrist@gmail.com](mailto:tim.loughrist@gmail.com)
 - [LinkedIn](https://linkedin.com/in/tim-loughrist-523712240)
