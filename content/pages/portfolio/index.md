@@ -7,9 +7,9 @@ type: "page"
 
 ## Active projects
 
-Both are being rebuilt as self-hosted, public demos on this server. No account needed: each visitor gets a throwaway sandbox that's deleted when they leave.
+Both are being rebuilt as self-hosted, public demos on this server. No account needed: each visitor gets a throwaway sandbox that's deleted when they leave. Tunnel Brawl's demo is live now; Braggart's is on the way.
 
-{{< project title="Tunnel Brawl" status="Work in progress" years="2023, rebuilt 2026" stack="Rails 8 · React · Action Cable · PostgreSQL" image="tunnelbrawl.png" alt="A four-clan game of Tunnel Brawl in progress" repo="https://github.com/tloughrist/Tunnelbrawl" demo_note="Live demo opening soon" >}}
+{{< project title="Tunnel Brawl" status="Work in progress" years="2023, rebuilt 2026" stack="Rails 8 · React · Action Cable · PostgreSQL" image="tunnelbrawl.png" alt="A four-clan game of Tunnel Brawl in progress" repo="https://github.com/tloughrist/Tunnelbrawl" demo="https://tunnelbrawl.timloughrist.com" >}}
 A real-time chess variant for two to four players, adapted from Mark Alan Osterhaus's *Bosworth*. Rival dwarf clans brawl over contested tunnels, and every move syncs live over WebSockets.
 
 The 2026 rebuild replaces accounts with throwaway demo sessions (hot-seat play on one screen, or an invite link for friends), hardens the API and real-time channel, enforces demo limits in the database itself, and moves the app from AWS to an isolated, self-hosted deployment.

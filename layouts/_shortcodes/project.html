@@ -14,8 +14,8 @@
     <p class="project-meta">{{ .Get "years" }}{{ with .Get "stack" }} · {{ . }}{{ end }}</p>
     {{ .Inner | .Page.RenderString (dict "display" "block") }}
     <p class="project-links">
+      {{- with .Get "demo" }}<a class="project-demo" href="{{ . }}">Play the live demo</a> · {{ end -}}
       {{- with .Get "repo" }}<a href="{{ . }}">Source on GitHub</a>{{ end -}}
-      {{- with .Get "demo" }} · <a href="{{ . }}">Live demo</a>{{ end -}}
       {{- with .Get "demo_note" }} · <span class="project-note">{{ . }}</span>{{ end -}}
     </p>
   </div>
