@@ -1,0 +1,10 @@
+{{- /* An archived project: {{< archived title="…" year="2023" link="/…/" image="file.png" >}}One-line summary{{< /archived >}} */ -}}
+{{- $img := "" -}}
+{{- with .Get "image" }}{{ with $.Page.Resources.Get . }}{{ $img = .Fill "480x270 jpg q75 Top" }}{{ end }}{{ end -}}
+<li class="archived">
+  <a href="{{ .Get "link" }}">
+    {{- with $img }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy">{{ end }}
+    <span class="archived-title">{{ .Get "title" }}</span>
+  </a>
+  <span class="archived-meta">{{ .Get "year" }}{{ with .Inner }} · {{ . | $.Page.RenderString }}{{ end }}</span>
+</li>
